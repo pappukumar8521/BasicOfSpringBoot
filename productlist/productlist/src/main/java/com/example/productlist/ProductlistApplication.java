@@ -9,11 +9,12 @@ public class ProductlistApplication {
 
 	public static void main(String[] args) {
 
-	ApplicationContext context =	SpringApplication.run(ProductlistApplication.class, args);
-	Mycomponent myComponent=context.getBean(Mycomponent.class);
-	myComponent.getGatmessage();
-	}
+		ApplicationContext context = SpringApplication.run(ProductlistApplication.class, args);
+		Mycomponent myComponent = context.getBean(Mycomponent.class);
+		myComponent.getMessage();
 
-	//Mycomponent mycomponent=new Mycomponent();
+		//Mycomponent mycomponent=new Mycomponent();
+
+	}
 
 }
